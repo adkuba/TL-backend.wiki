@@ -28,6 +28,17 @@ Welcome to the TL-backend wiki!
 - [Get all subEvents by main timelineId](EventController#get-all-subevents-by-main-timelineid)
 
 
+
+
+
+---
+## File Controller
+- [Delete resources](FileController#delete-resources)
+
+
+
+
+
 ---
 ## ResponsesModels
 TODO
