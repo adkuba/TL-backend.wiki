@@ -1,4 +1,4 @@
-- [Endpoints](#endpoints)
+- [Sign in](#sign-in)
     - [Login Request](#login-request)
 - [Refresh token](#refresh-token)
 - [Sign up](#sign-up)
