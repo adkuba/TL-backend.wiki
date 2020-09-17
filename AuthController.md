@@ -30,7 +30,7 @@ HTTP Status Code                  | Scenario
 201 Ok                            | user succesfully logged in
 400 Bad Request                   | bad credentials
 
-Response is [JwtResponse](ResponsesModels.md#jwt-response)
+Response is [JwtResponse](ResponsesModels#jwt-response)
 
 
 
@@ -52,7 +52,7 @@ HTTP Status Code                  | Scenario
 201 Ok                            | user succesfully refreshed jwt token
 400 Bad Request                   | bad cookie
 
-Response is [JwtResponse](ResponsesModels.md#jwt-response)
+Response is [JwtResponse](ResponsesModels#jwt-response)
 
 
 
@@ -72,7 +72,7 @@ Parameter                         | Type    | Description
 `username`                        | String  | user's username
 `fullName`                        | String  | user's full name
 `email`                           | String  | user's email
-`roles`                           | Set\<String\>  | user [roles](ResponsesModels.md#user-response)
+`roles`                           | Set\<String\>  | user [roles](ResponsesModels#user-response)
 `recaptchaToken`                  | String  | token from Google Recaptcha
 `password`                        | String  | user's password
 
