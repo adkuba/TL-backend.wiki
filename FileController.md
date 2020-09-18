@@ -16,6 +16,7 @@ POST /api/files
 Parameter                         | Type    | Description
 ----------------------------------|---------|------------
 `urls`                            | List\<String\>  | resources URL
+
 **consumes "multipart/form-data"**
 
 

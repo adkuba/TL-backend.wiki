@@ -15,6 +15,7 @@ Welcome to the TL-backend wiki!
 
 
 
+
 ---
 ## Event Controller
 - [Create event](EventController#create-event)
@@ -31,9 +32,32 @@ Welcome to the TL-backend wiki!
 
 
 
+
 ---
 ## File Controller
 - [Delete resources](FileController#delete-resources)
+
+
+
+
+
+
+---
+## Statistics controller
+- [Homepage view](StatisticsController#homepage-view)
+- [Get all statistics](StatisticsController#get-all-statistics)
+    - [Statistics](StatisticsController#statistics)
+- [Get all devices](StatisticsController#get-all-devices)
+- [Create review](StatisticsController#create-review)
+    - [Review](StatisticsController#review)
+- [Get locations](StatisticsController#get-locations)
+    - [Stat response](StatisticsController#stat-response)
+- [Get views](StatisticsController#get-views)
+- [Get profile locations](StatisticsController#get-profile-locations)
+- [Get profile views](StatisticsController#get-profile-views)
+- [Create backup](StatisticsController#create-backup)
+- [Restore backup](StatisticsController#restore-backup)
+- [Update geolocation](StatisticsController#update-geolocation)
 
 
 
