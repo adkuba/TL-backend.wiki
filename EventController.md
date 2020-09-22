@@ -88,7 +88,7 @@ HTTP Status Code                  | Scenario
 201 Ok                            | images added to event
 400 Bad Request                   | error
 
-Returns event with added pictures. Pictures are now in google storage and parsed to URL.
+Returns event with added pictures. Pictures are now in Google Storage and parsed to URL link in response.
 
 
 
@@ -96,7 +96,7 @@ Returns event with added pictures. Pictures are now in google storage and parsed
 
 ---
 ## Add pictures URL
-Links already uploaded pictures to event. Useful during events edit.
+Links already uploaded pictures to event. Usefull during event edit.
 
 **Path**
 ```

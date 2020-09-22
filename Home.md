@@ -64,6 +64,35 @@ Welcome to the TL-backend wiki!
 
 
 ---
+## Timeline controller
+- [Create timeline](TimelineController#create-timeline)
+    - [Timeline](TimelineController#timeline)
+- [Create timelines](TimelineController#create-timelines)
+- [Add pictures](TimelineController#add-pictures)
+- [Add pictures url](TimelineController#add-pictures-url)
+- [Like timeline](TimelineController#like-timeline)
+- [Make active](TimelineController#make-active)
+- [Dislike timeline](TimelineController#dislike-timeline)
+- [Delete main timeline](TimelineController#delete-main-timeline)
+- [Delete user timelines](TimelineController#delete-user-timelines)
+- [Get reported](TimelineController#get-reported)
+- [Get user timelines](TimelineController#get-user-timelines)
+- [Get homepage special](TimelineController#get-homepage-special)
+- [Homepage timelines](TimelineController#homepage-timelines)
+    - [Homepage request](TimelineController#homepage-request)
+- [Get timeline by id](TimelineController#get-timeline-by-id)
+- [Get timeline by id editor](TimelineController#get-timeline-by-id-editor)
+- [Report timeline](TimelineController#report-timeline)
+- [Unreport timeline](TimelineController#unreport-timeline)
+- [Premium view](TimelineController#premium-view)
+- [Get timeline by event id](TimelineController#get-timeline-by-event-id)
+- [Search timelines](TimelineController#search-timelines)
+- [Get all timelines](TimelineController#get-all-timelines)
+
+
+
+
+---
 ## ResponsesModels
 TODO
 
