@@ -2,7 +2,7 @@ Welcome to the TL-backend wiki!
 
 ---
 # Master table of contents
-## AuthController
+## Auth Controller
 - [Sign in](AuthController#sign-in)
     - [Login Request](AuthController#login-request)
 - [Refresh token](AuthController#refresh-token)
@@ -43,7 +43,7 @@ Welcome to the TL-backend wiki!
 
 
 ---
-## Statistics controller
+## Statistics Controller
 - [Homepage view](StatisticsController#homepage-view)
 - [Get all statistics](StatisticsController#get-all-statistics)
     - [Statistics](StatisticsController#statistics)
@@ -64,7 +64,7 @@ Welcome to the TL-backend wiki!
 
 
 ---
-## Timeline controller
+## Timeline Controller
 - [Create timeline](TimelineController#create-timeline)
     - [Timeline](TimelineController#timeline)
 - [Create timelines](TimelineController#create-timelines)
@@ -92,11 +92,49 @@ Welcome to the TL-backend wiki!
 
 
 
+
+---
+## User Controller
+- [Delete user](UserController#delete-user)
+- [Get all users](UserController#get-all-users)
+- [Change email](UserController#change-email)
+- [Create subscription](UserController#create-subscription)
+    - [Subscription request](UserController#subscription-request)
+- [Cancel subscription](UserController#cancel-subscription)
+- [Change name](UserController#change-name)
+- [Change password](UserController#change-password)
+    - [Password reset request](UserController#password-reset-request)
+- [Check subscription](UserController#check-subscription)
+- [Get notifications](UserController#get-notifications)
+- [Block user](UserController#block-user)
+- [Unblock user](UserController#unblock-user)
+- [Check user](UserController#check-user)
+- [Follow user](UserController#follow-user)
+
+
+
+
 ---
 ## ResponsesModels
-TODO
+- [Jwt Response](ResponsesModels#jwt-response)
+- [User Response](ResponsesModels#user-response)
+- [Timeline response](ResponsesModels#timeline-response)
+- [Full timeline response](ResponsesModels#full-timeline-response)
+- [Interaction Event](ResponsesModels#interaction-event)
+- [File resource](ResponsesModels#file-resource)
+- [Device Info](ResponsesModels#device-info)
+- [User](ResponsesModels#user)
+- [Notification](ResponsesModels#notification)
+- [Notification message](ResponsesModels#notification-message)
+- [Password reset token](ResponsesModels#password-reset-token)
+
+
 
 
 ---
 ## Additional info
 <code>auth</code> and <code>public</code> path does not require jwt token.
+
+
+## Notes
+**[MessageResponse](ResponsesModels#message-response) should be implemented to all endpoints.**

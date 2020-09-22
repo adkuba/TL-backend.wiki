@@ -3,6 +3,7 @@
 - [Refresh token](#refresh-token)
 - [Sign up](#sign-up)
     - [Signup Request](#signup-request)
+    - [Message Response](#message-response)
 - [Logout](#logout)
 - [Reset password](#reset-password)
 - [Reset Password Change](#reset-password-change)
@@ -82,7 +83,13 @@ HTTP Status Code                  | Scenario
 201 Ok                            | user created
 400 Bad Request                   | other cases
 
-
+Errors returned in: 
+### Message response
+```yaml
+{
+    "message": "my error/succes message"
+}
+```
 
 
 
