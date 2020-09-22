@@ -57,7 +57,7 @@ POST /api/timelines
 }
 ```
 
-User, [FileResource](ResponsesModels#file-resource), [InteractionEvent](ResponsesModels#interaction-event) <br>
+[User](ResponsesModels#user), [FileResource](ResponsesModels#file-resource), [InteractionEvent](ResponsesModels#interaction-event) <br>
 viewsDetails = date, ( object -> deviceid, number-of-views)
 
 **Request params**
@@ -327,7 +327,7 @@ HTTP Status Code                  | Scenario
 ----------------------------------|---------------------
 201 Ok                            | reported timelines returned
 
-Returns List\<[TimelineResponse](#ResponsesModels#timeline-response)\>
+Returns List\<[TimelineResponse](ResponsesModels#timeline-response)\>
 
 
 
@@ -373,7 +373,7 @@ HTTP Status Code                  | Scenario
 201 Ok                            | user timelines returned
 400 Bad Request                   | error
 
-Returns List\<[TimelineResponse](#ResponsesModels#timeline-response)\> or List\<[UserResponse](ResponsesModels#user-response)\> for special section on homepage.
+Returns List\<[TimelineResponse](ResponsesModels#timeline-response)\> or List\<[UserResponse](ResponsesModels#user-response)\> for special section on homepage.
 
 
 
@@ -402,7 +402,7 @@ POST /api/timelines/public/homepage
 
 
 **Response** <br>
-Returns List\<[TimelineResponse](#ResponsesModels#timeline-response)\> of yet unseen timelines.
+Returns List\<[TimelineResponse](ResponsesModels#timeline-response)\> of yet unseen timelines.
 
 
 

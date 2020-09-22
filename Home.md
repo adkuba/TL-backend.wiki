@@ -8,6 +8,7 @@ Welcome to the TL-backend wiki!
 - [Refresh token](AuthController#refresh-token)
 - [Sign up](AuthController#sign-up)
     - [Signup Request](AuthController#signup-request)
+    - [Message Response](AuthController#message-response)
 - [Logout](AuthController#logout)
 - [Reset password](AuthController#reset-password)
 - [Reset Password Change](AuthController#reset-password-change)
@@ -137,4 +138,4 @@ Welcome to the TL-backend wiki!
 
 
 ## Notes
-**[MessageResponse](ResponsesModels#message-response) should be implemented to all endpoints.**
+**[MessageResponse](AuthController#message-response) should be implemented to all endpoints.**
